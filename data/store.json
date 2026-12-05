@@ -7,5 +7,19 @@
   "deliveryNote": "توصيل لجميع محافظات العراق. رسوم ومدة التوصيل تُؤكد مع المتجر قبل اعتماد الطلب.",
   "shippingFees": {},
   "currency": "IQD",
-  "reviewedAt": "2026-12-02"
+  "usdRate": 1300,
+  "categories": {
+    "women": "الملابس النسائية",
+    "men": "الملابس الرجالية",
+    "kids": "ملابس الأطفال",
+    "shoes": "الأحذية",
+    "home": "المنزلي"
+  },
+  "theme": {
+    "paper": "#faf9f6",
+    "brown": "#332a22",
+    "gold": "#9c8054",
+    "cream": "#eee9df"
+  },
+  "reviewedAt": "2026-12-05"
 }
